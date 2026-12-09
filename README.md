@@ -19,7 +19,7 @@ This harness tracks the **latest stable SDKs** and verifies only the tools neede
 
 ### Option A: Clone From GitHub (Recommended)
 ```bash
-git clone [this repo] my-new-app
+git clone https://github.com/redbrogdon/harness.git my-new-app
 cd my-new-app
 rm -rf .git && git init -b main
 git add . && git commit -m "Initialize workspace from harness"
